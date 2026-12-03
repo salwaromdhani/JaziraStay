@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="16dp"
+    app:cardBackgroundColor="@color/white"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="4dp"
+    app:strokeColor="@color/bordure"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/txtResCode"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Réservation : JZ-12345"
+                android:textColor="@color/texte"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtResStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:text="Confirmée"
+                android:textColor="#2A9D8F"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+        </RelativeLayout>
+
+        <TextView
+            android:id="@+id/txtResChambre"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Chambre Standard"
+            android:textColor="@color/gris"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/txtResDates"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="15/12/2026 au 18/12/2026"
+            android:textColor="@color/texte"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtResTotal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Total : 580 TND"
+            android:textColor="@color/ocean_blue"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <!-- Boutons d'action dynamiques selon le statut -->
+        <LinearLayout
+            android:id="@+id/layoutActions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:orientation="vertical">
+
+            <!-- Bouton QR Code (Confirmée) -->
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnResQr"
+                android:layout_width="match_parent"
+                android:layout_height="42dp"
+                android:layout_marginBottom="6dp"
+                android:background="@drawable/bg_bouton_reserver"
+                android:text="@string/btn_qr_code"
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:visibility="gone" />
+
+            <!-- Bouton Laisser un avis (Terminée) -->
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnResAvis"
+                android:layout_width="match_parent"
+                android:layout_height="42dp"
+                android:layout_marginBottom="6dp"
+                android:background="@drawable/bg_chip"
+                android:text="@string/btn_avis"
+                android:textAllCaps="false"
+                android:textColor="@color/or"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:visibility="gone" />
+
+            <LinearLayout
+                android:id="@+id/layoutSubActions"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <!-- Bouton Modifier -->
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btnResModifier"
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_marginEnd="4dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/inputstyle"
+                    android:text="@string/res_modifier"
+                    android:textAllCaps="false"
+                    android:textColor="@color/ocean_blue"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:visibility="gone" />
+
+                <!-- Bouton Annuler -->
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btnResAnnuler"
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_marginStart="4dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/inputstyle"
+                    android:text="@string/res_annuler"
+                    android:textAllCaps="false"
+                    android:textColor="@color/erreur"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:visibility="gone" />
+            </LinearLayout>
+        </LinearLayout>
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

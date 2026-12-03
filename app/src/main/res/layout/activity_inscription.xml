@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/creme"
+    android:fillViewport="true">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="32dp">
+
+        <!-- 1. EN-TÊTE BLEU MER AVEC BOUTON RETOUR -->
+        <LinearLayout
+            android:id="@+id/entete"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:layout_alignParentTop="true"
+            android:background="@drawable/bg_entete"
+            android:orientation="vertical"
+            android:paddingTop="16dp">
+
+            <ImageButton
+                android:id="@+id/btnRetour"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginStart="16dp"
+                android:background="@drawable/bg_retour"
+                android:contentDescription="@string/ins_retour"
+                android:src="@drawable/ic_retour"
+                app:tint="@color/ocean_blue" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal"
+                android:orientation="vertical"
+                android:paddingTop="4dp">
+
+                <ImageView
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:contentDescription="@string/app_name"
+                    android:elevation="4dp"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/logo_jazira" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="@string/app_name"
+                    android:textColor="@color/white"
+                    android:textSize="26sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="@string/slogan"
+                    android:textColor="@color/soleil"
+                    android:textSize="13sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- 2. CARTE BLANCHE DE FORMULAIRE (chevauche l'en-tête) -->
+        <LinearLayout
+            android:id="@+id/carte"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentTop="true"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="230dp"
+            android:layout_marginEnd="20dp"
+            android:background="@drawable/bg_carte"
+            android:elevation="8dp"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/ins_titre"
+                android:textColor="@color/texte"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="@string/ins_bienvenue_sous"
+                android:textColor="@color/gris"
+                android:textSize="13sp" />
+
+            <!-- NOM et PRÉNOM côte à côte -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:orientation="horizontal">
+
+                <!-- Colonne Nom -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="6dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/ins_nom"
+                        android:textColor="@color/texte"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+
+                    <EditText
+                        android:id="@+id/editNom"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:layout_marginTop="4dp"
+                        android:background="@drawable/inputstyle"
+                        android:drawableStart="@drawable/ic_person"
+                        android:drawablePadding="8dp"
+                        android:drawableTint="@color/turquoise"
+                        android:hint="@string/ins_nom_hint"
+                        android:inputType="textPersonName"
+                        android:paddingStart="10dp"
+                        android:paddingEnd="10dp"
+                        android:textColor="@color/black"
+                        android:textColorHint="@color/texteSecondaire"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:id="@+id/errNom"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/erreur"
+                        android:textSize="12sp" />
+                </LinearLayout>
+
+                <!-- Colonne Prénom -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/ins_prenom"
+                        android:textColor="@color/texte"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+
+                    <EditText
+                        android:id="@+id/editPrenom"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:layout_marginTop="4dp"
+                        android:background="@drawable/inputstyle"
+                        android:drawableStart="@drawable/ic_person"
+                        android:drawablePadding="8dp"
+                        android:drawableTint="@color/turquoise"
+                        android:hint="@string/ins_prenom_hint"
+                        android:inputType="textPersonName"
+                        android:paddingStart="10dp"
+                        android:paddingEnd="10dp"
+                        android:textColor="@color/black"
+                        android:textColorHint="@color/texteSecondaire"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:id="@+id/errPrenom"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/erreur"
+                        android:textSize="12sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- EMAIL -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/log_email"
+                android:textColor="@color/texte"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/editEmailIns"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="6dp"
+                android:background="@drawable/inputstyle"
+                android:drawableStart="@drawable/ic_mail"
+                android:drawablePadding="10dp"
+                android:drawableTint="@color/turquoise"
+                android:hint="@string/log_email_hint"
+                android:inputType="textEmailAddress"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:textColor="@color/black"
+                android:textColorHint="@color/texteSecondaire"
+                android:textSize="15sp" />
+
+            <TextView
+                android:id="@+id/errEmail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/erreur"
+                android:textSize="12sp" />
+
+            <!-- TÉLÉPHONE -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/ins_tel"
+                android:textColor="@color/texte"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/editTelIns"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="6dp"
+                android:background="@drawable/inputstyle"
+                android:drawableStart="@drawable/ic_phone"
+                android:drawablePadding="10dp"
+                android:drawableTint="@color/turquoise"
+                android:hint="@string/ins_tel_hint"
+                android:inputType="phone"
+                android:maxLength="8"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:textColor="@color/black"
+                android:textColorHint="@color/texteSecondaire"
+                android:textSize="15sp" />
+
+            <TextView
+                android:id="@+id/errTel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/erreur"
+                android:textSize="12sp" />
+
+            <!-- MOT DE PASSE -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/log_password"
+                android:textColor="@color/texte"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/editPwdIns"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="6dp"
+                android:background="@drawable/inputstyle"
+                android:drawableStart="@drawable/ic_lock"
+                android:drawableEnd="@drawable/ic_oeil"
+                android:drawablePadding="10dp"
+                android:drawableTint="@color/turquoise"
+                android:hint="@string/log_password_hint"
+                android:inputType="textPassword"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:textColor="@color/black"
+                android:textColorHint="@color/texteSecondaire"
+                android:textSize="15sp" />
+
+            <TextView
+                android:id="@+id/errPwd"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/erreur"
+                android:textSize="12sp" />
+
+            <!-- CONFIRMER LE MOT DE PASSE -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/ins_confirm"
+                android:textColor="@color/texte"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/editConfirmIns"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="6dp"
+                android:background="@drawable/inputstyle"
+                android:drawableStart="@drawable/ic_shield"
+                android:drawablePadding="10dp"
+                android:drawableTint="@color/turquoise"
+                android:hint="@string/log_password_hint"
+                android:inputType="textPassword"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:textColor="@color/black"
+                android:textColorHint="@color/texteSecondaire"
+                android:textSize="15sp" />
+
+            <TextView
+                android:id="@+id/errConfirm"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/erreur"
+                android:textSize="12sp" />
+
+            <!-- CONDITIONS -->
+            <CheckBox
+                android:id="@+id/checkConditions"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:buttonTint="@color/mer"
+                android:text="@string/ins_conditions"
+                android:textColor="@color/gris"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/errConditions"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/erreur"
+                android:textSize="12sp" />
+
+            <!-- BOUTON CRÉER MON COMPTE -->
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnCreerCompte"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="8dp"
+                android:background="@drawable/btnstyle"
+                android:elevation="4dp"
+                android:text="@string/ins_bouton"
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- 3. LIEN SE CONNECTER (sous la carte) -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/carte"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="48dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/ins_deja"
+                android:textColor="@color/gris"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/txtSeConnecter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:text="@string/ins_se_connecter"
+                android:textColor="@color/rose"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+    </RelativeLayout>
+</ScrollView>

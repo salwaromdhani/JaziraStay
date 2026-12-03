@@ -1,0 +1,205 @@
+<resources>
+    <string name="app_name">جزيرة ستاي</string>
+    <string name="slogan">إقامتك في متناول يدك</string>
+
+    <!-- صفحة تسجيل الدخول -->
+    <string name="log_titre">مرحباً بعودتك 👋</string>
+    <string name="log_sous_titre">سجل الدخول لإدارة حجوزاتك</string>
+    <string name="log_email">البريد الإلكتروني</string>
+    <string name="res_email">البريد الإلكتروني</string>
+    <string name="log_email_hint">مثال@بريد.كوم</string>
+    <string name="res_email_hint">مثال@بريد.كوم</string>
+    <string name="log_password">كلمة المرور</string>
+    <string name="log_oublie">نسيت كلمة المرور؟</string>
+    <string name="log_bouton">تسجيل الدخول ›</string>
+    <string name="log_pas_compte">ليس لديك حساب؟</string>
+    <string name="log_creer_compte">إنشاء حساب</string>
+    <string name="log_err_requis">هذا الحقل مطلوب</string>
+    <string name="log_err_cnx">البريد الإلكتروني أو كلمة المرور غير صحيحة</string>
+
+    <!-- صفحة التسجيل -->
+    <string name="ins_titre">إنشاء حساب</string>
+    <string name="ins_bienvenue">مرحباً بك في جزيرة ستاي</string>
+    <string name="ins_bienvenue_sous">أنشئ حسابك في دقيقة واحدة</string>
+    <string name="ins_nom">اللقب</string>
+    <string name="ins_nom_hint">لقبك</string>
+    <string name="ins_prenom">الاسم</string>
+    <string name="ins_prenom_hint">اسمك</string>
+    <string name="ins_tel">الهاتف</string>
+    <string name="ins_confirm">تأكيد كلمة المرور</string>
+    <string name="ins_conditions">أوافق على شروط الاستخدام</string>
+    <string name="ins_bouton">إنشاء حسابي</string>
+    <string name="ins_deja">لديك حساب بالفعل؟</string>
+    <string name="ins_se_connecter">تسجيل الدخول</string>
+    <string name="home_title">شاطئ خاص</string>
+    <string name="home_price">580 دينار / ليلة</string>
+    <string name="home_location">الحمامات، تونس</string>
+    <string name="home_bed">سريران كبيران</string>
+    <string name="home_wifi">واي فاي مجاني</string>
+    <string name="home_pool_eq">حمام سباحة</string>
+    <string name="home_desc_title">الوصف</string>
+    <string name="home_desc_text">فندق هادئ مواجه للبحر: شاطئ خاص برمل ناعم، مسبح، غرف مضيئة، سهرات حية ومقهى ومطعم مع إطلالة.</string>
+    <string name="home_see_more">عرض المزيد…</string>
+    <string name="home_see_less">عرض أقل…</string>
+    <string name="home_btn_book">احجز الآن</string>
+    <string name="home_btn_register">إنشاء حساب</string>
+    <string name="home_btn_login">تسجيل الدخول</string>
+    <string name="mini_pool">المسبح</string>
+    <string name="mini_rooms">الغرف</string>
+    <string name="mini_evenings">السهرات</string>
+    <string name="mini_cafe">المقهى</string>
+
+    <!-- صفحة الحجز -->
+    <string name="res_titre">حجز إقامة</string>
+    <string name="res_sous_titre">يرجى ملء تفاصيل حجزك</string>
+    <string name="number_of_guests">عدد الأشخاص</string>
+    <string name="free_label">مجاناً</string>
+    <string name="child_price_sub">+45 دينار / ليلة</string>
+    <string name="stay_options">خيارات الإقامة</string>
+    <string name="res_choose_dates">اختر تواريخ إقامتك</string>
+    <string name="res_choose_time">اختر وقت الوصول</string>
+    <string name="res_check_in_time">وقت الوصول</string>
+    <string name="res_arrival">الوصول</string>
+    <string name="res_departure">المغادرة</string>
+    <string name="res_select_dates">اختر التواريخ</string>
+    <string name="res_nights">ليالٍ</string>
+    <string name="res_total_price">المبلغ الإجمالي:</string>
+    <string name="res_adults">البالغون</string>
+    <string name="adults_18_years">18+ سنة (2 مشمولة)</string>
+    <string name="res_children">الأطفال</string>
+    <string name="res_nom">الاسم واللقب</string>
+    <string name="res_nom_hint">اسمك الكامل</string>
+    <string name="res_tel">الهاتف</string>
+    <string name="res_bouton">تأكيد الحجز</string>
+    <string name="res_chambre">نوع الغرفة</string>
+    <string name="res_chambre_normale">غرفة عادية</string>
+    <string name="res_chambre_standard">غرفة قياسية إطلالة على الحديقة</string>
+    <string name="res_chambre_vue_mer">غرفة ديلوكس إطلالة على البحر</string>
+    <string name="res_chambre_suite">الجناح الملكي</string>
+
+    <string name="dash_title">لوحة القيادة</string>
+    <string name="dash_total_res">إجمالي الحجوزات</string>
+    <string name="dash_turnover">رقم الأعمال الإجمالي</string>
+    <string name="dash_total_nights">الليالي المحجوزة</string>
+    <string name="dash_commission">العمولة الموفرة</string>
+    <string name="dash_commission_desc">المبلغ المحتفظ به من قبل الفندق بفضل الحجز المباشر</string>
+    <string name="dash_monthly_chart">الحجوزات شهرياً</string>
+    <string name="dash_top_rooms">الغرف الأكثر طلباً</string>
+    <string name="dash_total_clients">العملاء المسجلون</string>
+    <string name="dash_refresh">تحديث</string>
+
+    <string name="badge_direct">★ أفضل سعر للحجز المباشر (-5%)</string>
+    <string name="res_payment_method">طريقة الدفع</string>
+    <string name="pay_hotel">الدفع في الفندق (عند الوصول)</string>
+    <string name="pay_d17">البريد التونسي (D17)</string>
+    <string name="pay_flouci">فلوصي (Flouci)</string>
+    <string name="pay_card">بطاقة بنكية</string>
+    <string name="demo_payment_title">محاكاة الدفع (عرض توضيحي)</string>
+    <string name="demo_payment_desc">هذه شاشة محاكاة لأغراض جامعية. لن يتم إجراء أي معاملة حقيقية أو تسجيل بيانات مصرفية.</string>
+    <string name="demo_confirm">محاكاة نجاح الدفع</string>
+
+    <string name="contact_hotel">اتصل بالفندق</string>
+    <string name="reviews_title">التقييمات</string>
+
+    <string name="child_under_6">طفل (أقل من 6 سنوات، مجاناً)</string>
+    <string name="child_6_12">طفل (من 6 إلى 12 سنة، +45 دينار)</string>
+    <string name="opt_wifi">واي فاي (مشمول ومجاني)</string>
+    <string name="opt_clim">تكييف الهواء (+20 دينار/ليلة إذا كانت قياسية)</string>
+    <string name="opt_petit_dej">إفطار (+25 دينار/شخص/ليلة)</string>
+    <string name="opt_demi_pension">نصف إقامة (+55 دينار/شخص/ليلة)</string>
+    <string name="opt_parking">موقف سيارات (+10 دينار/ليلة)</string>
+    <string name="opt_lit_bebe">سرير أطفال (مجاناً)</string>
+    <string name="opt_navette">خدمة التوصيل من المطار (+60 دينار)</string>
+
+    <string name="price_details_title">تفاصيل السعر</string>
+    <string name="subtotal">المجموع الفرعي</string>
+    <string name="discount_direct">خصم الحجز المباشر (-5 %)</string>
+    <string name="total_label">المجموع</string>
+    <string name="scan_gallery">مسح من المعرض</string>
+    <string name="enter_code">إدخال الرمز</string>
+    <string name="tab_available">متاحة</string>
+    <string name="tab_reserved">محجوزة</string>
+    <string name="occupancy_rate">نسبة الاشغال</string>
+    <string name="btn_qr_code">📱 رمز الاستجابة السريعة للوصول</string>
+    <string name="btn_avis">⭐ ترك تقييم معتمد</string>
+
+    <string name="ou_nous_trouver">أين تجدنا</string>
+    <string name="hotel_adresse_desc">الحمامات، تونس</string>
+    <string name="btn_itineraire">الاتجاهات</string>
+    <string name="btn_ouvrir_gmaps">فتح في خريطة جوجل</string>
+    <string name="distance_titre">على أي مسافة أنا؟</string>
+    <string name="distance_calculating">جاري حساب المسافة…</string>
+    <string name="distance_result">المسافة بخط مستقيم: %s</string>
+    <string name="distance_unknown">موقع GPS غير متوفر</string>
+    <string name="distance_fixed_1">من تونس: ~65 كم</string>
+    <string name="distance_fixed_2">من مطار النفيضة: ~40 كم</string>
+    <string name="map_fullscreen">تكبير الخريطة</string>
+    <string name="osm_copyright">© مساهمو OpenStreetMap</string>
+    <string name="btn_qr_itineraire">الاتجاهات إلى الفندق</string>
+
+    <!-- تفاصيل السعر -->
+    <string name="lbl_extra_adult">بالغ إضافي</string>
+    <string name="lbl_child_6_12">طفل (6-12 سنة)</string>
+    <string name="lbl_clim">تكييف الهواء</string>
+    <string name="lbl_petit_dej">إفطار</string>
+    <string name="lbl_demi_pension">نصف إقامة</string>
+    <string name="lbl_parking">موقف سيارات</string>
+    <string name="lbl_lit_bebe_gratuit">سرير أطفال: مجاناً</string>
+    <string name="lbl_navette_aeroport">خدمة التوصيل من المطار: سعر ثابت</string>
+    <string name="lbl_nuits">ليالٍ</string>
+    <string name="lbl_pers">أشخاص</string>
+
+    <!-- التقييمات والأسعار -->
+    <string name="reviews_empty">كن أول من يترك تقييماً!</string>
+    <string name="rating_new">جديد</string>
+    <string name="rating_reviews_count">%.1f (%d تقييم)</string>
+    <string name="default_rating_reviews">4.9 (128 تقييم)</string>
+    <string name="per_night">/ ليلة</string>
+    <string name="home_desc_complet">استمتع بإقامة لا تُنسى مع خدمة راقية، وسبا للاسترخاء، وأنشطة مائية ومأكولات فاخرة.</string>
+    <string name="admin_clients_nom">الاسم</string>
+    <string name="admin_clients_telephone">الهاتف</string>
+    <string name="admin_clients_action">إجراء</string>
+    <string name="admin_clients_aucun">لا يوجد عملاء مسجلون</string>
+
+    <!-- Pourquoi choisir JaziraStay -->
+    <string name="why_choose_jazira">لماذا تختار جزيرة ستاي؟</string>
+    <string name="feature_free_cancel">إلغاء مجاني</string>
+    <string name="feature_secure_payment">دفع آمن</string>
+    <string name="feature_sea_view">إطلالة على البحر</string>
+
+    <!-- برنامج الولاء والحجوزات -->
+    <string name="loyalty_title">برنامج الولاء 🌟</string>
+    <string name="loyalty_points">النقاط المجمعة: %d نقطة</string>
+    <string name="loyalty_points_default">النقاط المجمعة: 0 نقطة</string>
+    <string name="loyalty_palier_reached">🎁 تم الوصول إلى المستوى (50 نقطة): خصم 10% على إقامتك القادمة!</string>
+    <string name="loyalty_palier_need">متبقي %d نقطة للوصول لخصم 10%%</string>
+    <string name="loyalty_palier_default">متبقي 50 نقطة للوصول لخصم 10%</string>
+    <string name="res_empty_title">لم يتم العثور على أي حجز</string>
+    <string name="res_empty_desc">قم بإجراء حجزك الأول!</string>
+    <string name="res_error_title">خطأ أثناء تحميل الحجوزات</string>
+
+    <!-- تفاصيل ونموذج العميل -->
+    <string name="lbl_client_email">البريد الإلكتروني:</string>
+    <string name="lbl_client_tel">الهاتف:</string>
+    <string name="lbl_client_registered">مسجل بتاريخ:</string>
+    <string name="lbl_client_reservations">الحجوزات:</string>
+    <string name="admin_client_info_sub">معلومات العميل</string>
+    <string name="btn_voir">عرض</string>
+
+    <!-- رسائل التحقق والتنبيهات -->
+    <string name="log_err_fields">يرجى ملء جميع الحقول</string>
+    <string name="toast_admin_login_success">تم تسجيل دخول المسؤول بنجاح!</string>
+    <string name="toast_login_success">تم تسجيل الدخول بنجاح!</string>
+    <string name="toast_instructions_sent">تم إرسال التعليمات إلى %s</string>
+    <string name="toast_valid_email_req">يرجى إدخال بريد إلكتروني صالحة</string>
+    <string name="toast_signup_error">حدث خطأ أثناء التسجيل</string>
+    <string name="toast_checkin_hours">الوصول متاح بين الساعة 12:00 والساعة 23:00</string>
+    <string name="toast_max_capacity">السعة القصوى لهذه الغرفة: %d أشخاص</string>
+    <string name="toast_select_dates">يرجى اختيار تواريخ إقامتك</string>
+    <string name="toast_code_not_found">رمز الحجز غير موجود</string>
+    <string name="toast_res_cancelled">تم إلغاء الحجز بنجاح</string>
+    <string name="toast_fill_fields">يرجى ملء الاسم واللقب والبريد الإلكتروني.</string>
+    <string name="toast_client_updated">تم تحديث بيانات العميل بنجاح!</string>
+    <string name="toast_client_created">تم تسجيل العميل بنجاح!</string>
+    <string name="toast_client_deleted">تم حذف العميل بنجاح</string>
+</resources>

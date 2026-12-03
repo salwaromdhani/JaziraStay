@@ -1,0 +1,266 @@
+<resources>
+    <!-- Textes qui ne changent pas selon la langue -->
+    <string name="app_name" translatable="false">Jazira Stay</string>
+    <string name="log_email_hint">exemple@mail.com</string>
+    <string name="log_password_hint" translatable="false">••••••••</string>
+    <string name="ins_tel_hint" translatable="false">+216 __ ___ ___</string>
+    <string name="res_email_hint">exemple@mail.com</string>
+    <string name="res_tel_hint" translatable="false">+216 __ ___ ___</string>
+    <string name="res_date_arrivee_hint" translatable="false">20/07/2025</string>
+    <string name="res_date_depart_hint" translatable="false">27/07/2025</string>
+    <string name="pay_flouci" translatable="false">Flouci</string>
+
+    <string name="slogan">Votre séjour, à portée de main</string>
+
+    <!-- Page Connexion -->
+    <string name="log_titre">Bon retour 👋</string>
+    <string name="log_sous_titre">Connectez-vous pour gérer vos réservations</string>
+    <string name="log_email">Email</string>
+    <string name="log_password">Mot de passe</string>
+    <string name="log_oublie">Mot de passe oublié ?</string>
+    <string name="log_bouton">Se connecter  ›</string>
+    <string name="log_pas_compte">Pas de compte ?</string>
+    <string name="log_creer_compte">Créer un compte</string>
+    <string name="log_err_requis">Ce champ est obligatoire</string>
+    <string name="log_err_cnx">Email ou mot de passe incorrect</string>
+
+    <!-- Page Créer un compte -->
+    <string name="ins_titre">Créer un compte</string>
+    <string name="ins_bienvenue">Bienvenue sur Jazira Stay</string>
+    <string name="ins_bienvenue_sous">Créez votre compte en 1 minute</string>
+    <string name="ins_nom">Nom</string>
+    <string name="ins_nom_hint">Votre nom</string>
+    <string name="ins_prenom">Prénom</string>
+    <string name="ins_prenom_hint">Votre prénom</string>
+    <string name="ins_tel">Téléphone</string>
+    <string name="ins_confirm">Confirmer le mot de passe</string>
+    <string name="ins_conditions">J\'accepte les conditions d\'utilisation</string>
+    <string name="ins_bouton">Créer mon compte</string>
+    <string name="ins_deja">Déjà un compte ?</string>
+    <string name="ins_se_connecter">Se connecter</string>
+    <string name="ins_retour">Retour</string>
+
+    <!-- Messages d'erreur -->
+    <string name="err_email">Adresse email non valide</string>
+    <string name="err_tel">Numéro à 8 chiffres</string>
+    <string name="err_court">6 caractères minimum</string>
+    <string name="err_confirm">Les mots de passe ne sont pas identiques</string>
+    <string name="err_existe">Cet email a déjà un compte</string>
+    <string name="err_conditions">Vous devez accepter les conditions</string>
+    <string name="ins_succes">Compte créé ! Connectez-vous.</string>
+
+    <!-- Page d'Accueil -->
+    <string name="home_title">Plage Privée</string>
+    <string name="home_subtitle">Votre havre de paix au bord de l\'eau</string>
+    <string name="home_beach_title">Plage Privée</string>
+    <string name="home_price">580 TND / nuit</string>
+    <string name="home_location">Hammamet, Tunisie</string>
+    <string name="home_bed">2 grands lits</string>
+    <string name="home_wifi">Wi-Fi gratuit</string>
+    <string name="home_pool_eq">Piscine</string>
+    <string name="home_desc_title">Description</string>
+    <string name="home_desc_text">Un hôtel calme face à la mer : plage privée au sable fin, piscine, chambres lumineuses, soirées animées et café-restaurant avec vue.</string>
+    <string name="home_see_more">Voir plus…</string>
+    <string name="home_see_less">Voir moins…</string>
+    <string name="mini_pool">Piscine</string>
+    <string name="mini_rooms">Chambres</string>
+    <string name="mini_evenings">Soirées</string>
+    <string name="mini_cafe">Café</string>
+    <string name="home_beach_desc">Sable fin et eaux turquoise de la Méditerranée</string>
+    <string name="home_section_title">Découvrez notre hôtel</string>
+    <string name="home_pool">Piscine</string>
+    <string name="home_pool_desc">Piscine extérieure &amp; bains de soleil</string>
+    <string name="home_rooms">Chambres</string>
+    <string name="home_rooms_desc">Luxe, confort &amp; vue imprenable</string>
+    <string name="home_evenings">Soirées</string>
+    <string name="home_evenings_desc">Animations, musique live &amp; spectacles</string>
+    <string name="home_cafe">Café</string>
+    <string name="home_cafe_desc">Lounge, boissons &amp; douceurs</string>
+    <string name="home_btn_book">Réserver maintenant</string>
+    <string name="home_btn_register">Créer un compte</string>
+    <string name="home_btn_login">Se connecter</string>
+
+    <!-- Page Réservation -->
+    <string name="res_titre">Réserver un Séjour</string>
+    <string name="res_sous_titre">Remplissez les détails de votre réservation</string>
+    <string name="number_of_guests">Nombre de personnes</string>
+    <string name="free_label">Gratuit</string>
+    <string name="child_price_sub">+45 TND / nuit</string>
+    <string name="stay_options">Options de séjour</string>
+    <string name="res_choose_dates">Choisissez vos dates de séjour</string>
+    <string name="res_choose_time">Choisissez votre heure d\'arrivée</string>
+    <string name="res_check_in_time">Heure d\'arrivée</string>
+    <string name="res_arrival">Arrivée</string>
+    <string name="res_departure">Départ</string>
+    <string name="res_select_dates">Sélectionner les dates</string>
+    <string name="res_nights">nuits</string>
+    <string name="res_total_price">Montant total :</string>
+    <string name="res_adults">Adultes</string>
+    <string name="adults_18_years">18+ ans (2 inclus)</string>
+    <string name="res_children">Enfants</string>
+    <string name="res_nom">Nom et Prénom</string>
+    <string name="res_nom_hint">Votre nom complet</string>
+    <string name="res_email">Email</string>
+    <string name="res_tel">Téléphone</string>
+    <string name="res_chambre">Type de chambre</string>
+    <string name="res_chambre_normale">Chambre Normale</string>
+    <string name="res_chambre_standard">Chambre Standard Vue Jardin</string>
+    <string name="res_chambre_vue_mer">Chambre Deluxe Vue Mer</string>
+    <string name="res_chambre_suite">Suite Royale</string>
+    <string name="res_date_arrivee">Date d\'arrivée (JJ/MM/AAAA)</string>
+    <string name="res_date_depart">Date de départ (JJ/MM/AAAA)</string>
+    <string name="res_bouton">Confirmer la réservation</string>
+    <string name="res_succes">Réservation enregistrée avec succès !</string>
+
+    <!-- Mes Réservations & Modification -->
+    <string name="res_mes_titre">Mes réservations</string>
+    <string name="res_nouvelle">+ Nouvelle réservation</string>
+    <string name="res_modifier">Modifier</string>
+    <string name="res_supprimer">Supprimer</string>
+    <string name="res_modifier_titre">Modifier la réservation</string>
+    <string name="res_enregistrer">Enregistrer</string>
+    <string name="res_annuler">Annuler</string>
+    <string name="nav_accueil">Accueil</string>
+    <string name="nav_reservations">Réservations</string>
+    <string name="nav_profil">Profil</string>
+    <string name="nav_clients">Clients</string>
+
+    <!-- Admin Clients -->
+    <string name="admin_clients_titre">Gestion des clients</string>
+    <string name="admin_clients_recherche">Rechercher un client</string>
+    <string name="admin_clients_ajouter">+ Ajouter un client</string>
+    <string name="admin_fiche_titre">Fiche client</string>
+    <string name="admin_form_titre">Ajouter / Modifier client</string>
+    <string name="admin_profil_titre">Profil Administrateur</string>
+    <string name="admin_role">Administrateur Principal</string>
+    <string name="admin_deconnexion">Se déconnecter</string>
+
+    <!-- Tableau de bord (Dashboard) -->
+    <string name="dash_title">Tableau de bord</string>
+    <string name="dash_total_res">Réservations totales</string>
+    <string name="dash_turnover">Chiffre d\'affaires</string>
+    <string name="dash_total_nights">Nuits réservées</string>
+    <string name="dash_commission">Commission économisée</string>
+    <string name="dash_commission_desc">Montant gardé par l\'hôtel grâce à la réservation directe</string>
+    <string name="dash_monthly_chart">Réservations par mois</string>
+    <string name="dash_top_rooms">Chambres populaires</string>
+    <string name="dash_total_clients">Clients inscrits</string>
+    <string name="dash_refresh">Actualiser</string>
+
+    <!-- Paiement et Réduction directe -->
+    <string name="badge_direct">★ Meilleur prix en réservation directe (-5%)</string>
+    <string name="res_payment_method">Mode de paiement</string>
+    <string name="pay_hotel">Paiement à l\'hôtel (à l\'arrivée)</string>
+    <string name="pay_d17">D17 (La Poste)</string>
+    <string name="pay_card">Carte bancaire</string>
+    <string name="demo_payment_title">Simulation de paiement (Démonstration)</string>
+    <string name="demo_payment_desc">Ceci est un écran de simulation pour projet universitaire. Aucune vraie transaction ni donnée bancaire n\'est enregistrée.</string>
+    <string name="demo_confirm">Simuler le paiement réussi</string>
+
+    <string name="contact_hotel">Contacter l\'hôtel</string>
+    <string name="reviews_title">Avis vérifiés</string>
+
+    <!-- Étape 1 : Options et tranches d'âge -->
+    <string name="child_under_6">Enfant (&lt; 6 ans, Gratuit)</string>
+    <string name="child_6_12">Enfant (6 - 12 ans, +45 TND)</string>
+    <string name="opt_wifi">Wi-Fi (Inclus &amp; Gratuit)</string>
+    <string name="opt_clim">Climatisation (+20 TND/nuit si Standard)</string>
+    <string name="opt_petit_dej">Petit-déjeuner (+25 TND/pers/nuit)</string>
+    <string name="opt_demi_pension">Demi-pension (+55 TND/pers/nuit)</string>
+    <string name="opt_parking">Parking (+10 TND/nuit)</string>
+    <string name="opt_lit_bebe">Lit bébé (Gratuit)</string>
+    <string name="opt_navette">Navette aéroport (+60 TND)</string>
+
+    <string name="price_details_title">Détail du prix</string>
+    <string name="subtotal">Sous-total</string>
+    <string name="discount_direct">Réduction réservation directe (-5 %)</string>
+    <string name="total_label">TOTAL</string>
+    <string name="scan_gallery">Scanner depuis la galerie</string>
+    <string name="enter_code">Saisir le code</string>
+    <string name="tab_available">Disponibles</string>
+    <string name="tab_reserved">Réservées</string>
+    <string name="occupancy_rate">Taux d\'occupation</string>
+    <string name="btn_qr_code">📱 Mon QR code d\'arrivée</string>
+    <string name="btn_avis">⭐ Laisser un avis vérifié</string>
+
+    <!-- Localisation & Carte (OpenStreetMap) -->
+    <string name="ou_nous_trouver">Où nous trouver</string>
+    <string name="hotel_adresse_desc">Hammamet, Tunisie</string>
+    <string name="btn_itineraire">Itinéraire</string>
+    <string name="btn_ouvrir_gmaps">Ouvrir dans Google Maps</string>
+    <string name="distance_titre">À quelle distance suis-je ?</string>
+    <string name="distance_calculating">Calcul de la distance…</string>
+    <string name="distance_result">Distance à vol d\'oiseau : %s</string>
+    <string name="distance_unknown">Position GPS non disponible</string>
+    <string name="distance_fixed_1">Depuis Tunis : ~65 km</string>
+    <string name="distance_fixed_2">Depuis l\'aéroport d\'Enfidha : ~40 km</string>
+    <string name="map_fullscreen">Agrandir la carte</string>
+    <string name="osm_copyright">© OpenStreetMap contributors</string>
+    <string name="btn_qr_itineraire">Itinéraire vers l\'hôtel</string>
+
+    <!-- Libellés du détail du prix -->
+    <string name="lbl_extra_adult">Adulte supplémentaire</string>
+    <string name="lbl_child_6_12">Enfant 6–12 ans</string>
+    <string name="lbl_clim">Climatisation</string>
+    <string name="lbl_petit_dej">Petit-déjeuner</string>
+    <string name="lbl_demi_pension">Demi-pension</string>
+    <string name="lbl_parking">Parking</string>
+    <string name="lbl_lit_bebe_gratuit">Lit bébé : Gratuit</string>
+    <string name="lbl_navette_aeroport">Navette aéroport : Forfait</string>
+    <string name="lbl_nuits">nuits</string>
+    <string name="lbl_pers">pers.</string>
+
+    <!-- Avis et tarifs -->
+    <string name="reviews_empty">Soyez le premier à laisser un avis !</string>
+    <string name="rating_new">Nouveau</string>
+    <string name="rating_reviews_count">%.1f (%d avis)</string>
+    <string name="default_rating_reviews">4.9 (128 avis)</string>
+    <string name="per_night">/ nuit</string>
+    <string name="home_desc_complet">Profitez d\'un séjour inoubliable avec un service haut de gamme, un spa relaxant, des activités nautiques et une cuisine raffinée.</string>
+    <string name="admin_clients_nom">Nom</string>
+    <string name="admin_clients_telephone">Téléphone</string>
+    <string name="admin_clients_action">Action</string>
+    <string name="admin_clients_aucun">Aucun client inscrit</string>
+
+    <!-- Pourquoi choisir JaziraStay -->
+    <string name="why_choose_jazira">Pourquoi choisir JaziraStay ?</string>
+    <string name="feature_free_cancel">Annulation gratuite</string>
+    <string name="feature_secure_payment">Paiement sécurisé</string>
+    <string name="feature_sea_view">Vue sur la mer</string>
+
+    <!-- Programme de fidélité & Réservations -->
+    <string name="loyalty_title">Programme Fidélité 🌟</string>
+    <string name="loyalty_points">Points accumulés : %d pts</string>
+    <string name="loyalty_points_default">Points accumulés : 0 pts</string>
+    <string name="loyalty_palier_reached">🎁 Palier atteint (50 pts) : -10 % sur votre prochain séjour !</string>
+    <string name="loyalty_palier_need">Encore %d pts pour le palier -10 %%</string>
+    <string name="loyalty_palier_default">Encore 50 pts pour le palier -10 %</string>
+    <string name="res_empty_title">Aucune réservation trouvée</string>
+    <string name="res_empty_desc">Effectuez votre première réservation !</string>
+    <string name="res_error_title">Erreur lors du chargement des réservations</string>
+
+    <!-- Fiche Client & Formulaire Client -->
+    <string name="lbl_client_email">Email :</string>
+    <string name="lbl_client_tel">Téléphone :</string>
+    <string name="lbl_client_registered">Inscrit le :</string>
+    <string name="lbl_client_reservations">Réservations :</string>
+    <string name="admin_client_info_sub">Informations du client</string>
+    <string name="btn_voir">Voir</string>
+
+    <!-- Validation et Messages Toasts -->
+    <string name="log_err_fields">Veuillez remplir tous les champs</string>
+    <string name="toast_admin_login_success">Connexion Administrateur réussie !</string>
+    <string name="toast_login_success">Connexion réussie !</string>
+    <string name="toast_instructions_sent">Instructions envoyées à %s</string>
+    <string name="toast_valid_email_req">Veuillez entrer un email valide</string>
+    <string name="toast_signup_error">Erreur lors de l\'inscription</string>
+    <string name="toast_checkin_hours">L\'arrivée est possible entre 12h et 23h</string>
+    <string name="toast_max_capacity">Capacité maximale de cette chambre : %d personnes</string>
+    <string name="toast_select_dates">Veuillez choisir vos dates de séjour</string>
+    <string name="toast_code_not_found">Code de réservation introuvable</string>
+    <string name="toast_res_cancelled">Réservation annulée avec succès</string>
+    <string name="toast_fill_fields">Veuillez remplir le nom, prénom et email.</string>
+    <string name="toast_client_updated">Client mis à jour avec succès !</string>
+    <string name="toast_client_created">Client enregistré avec succès !</string>
+    <string name="toast_client_deleted">Client supprimé avec succès</string>
+</resources>

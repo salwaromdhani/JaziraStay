@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <!-- Fond turquoise très clair pour les 3 petites cartes d'équipements -->
+    <solid android:color="#E0F7F9" />
+    <corners android:radius="16dp" />
+</shape>

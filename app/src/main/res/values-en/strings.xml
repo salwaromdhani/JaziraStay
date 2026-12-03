@@ -1,0 +1,206 @@
+<resources>
+    <string name="app_name">Jazira Stay</string>
+    <string name="slogan">Your stay, at your fingertips</string>
+
+    <!-- Login Page -->
+    <string name="log_titre">Welcome back 👋</string>
+    <string name="log_sous_titre">Sign in to manage your reservations</string>
+    <string name="log_email">Email Address</string>
+    <string name="res_email">Email Address</string>
+    <string name="log_email_hint">example@mail.com</string>
+    <string name="res_email_hint">example@mail.com</string>
+    <string name="log_password">Password</string>
+    <string name="log_oublie">Forgot password?</string>
+    <string name="log_bouton">Sign in ›</string>
+    <string name="log_pas_compte">Don\'t have an account?</string>
+    <string name="log_creer_compte">Create account</string>
+    <string name="log_err_requis">This field is required</string>
+    <string name="log_err_cnx">Incorrect email or password</string>
+
+    <!-- Register Page -->
+    <string name="ins_titre">Create account</string>
+    <string name="ins_bienvenue">Welcome to Jazira Stay</string>
+    <string name="ins_bienvenue_sous">Create your account in 1 minute</string>
+    <string name="ins_nom">Last Name</string>
+    <string name="ins_nom_hint">Your last name</string>
+    <string name="ins_prenom">First Name</string>
+    <string name="ins_prenom_hint">Your first name</string>
+    <string name="ins_tel">Phone</string>
+    <string name="ins_confirm">Confirm Password</string>
+    <string name="ins_conditions">I agree to the Terms of Service</string>
+    <string name="ins_bouton">Create my account</string>
+    <string name="ins_deja">Already have an account?</string>
+    <string name="ins_se_connecter">Sign in</string>
+
+    <string name="home_title">Private Beach</string>
+    <string name="home_price">580 TND / night</string>
+    <string name="home_location">Hammamet, Tunisia</string>
+    <string name="home_bed">2 king beds</string>
+    <string name="home_wifi">Free Wi-Fi</string>
+    <string name="home_pool_eq">Swimming Pool</string>
+    <string name="home_desc_title">Description</string>
+    <string name="home_desc_text">A quiet hotel facing the sea: private fine sand beach, swimming pool, bright rooms, lively evenings and café-restaurant with a view.</string>
+    <string name="home_see_more">See more…</string>
+    <string name="home_see_less">See less…</string>
+    <string name="home_btn_book">Book Now</string>
+    <string name="home_btn_register">Create Account</string>
+    <string name="home_btn_login">Log In</string>
+    <string name="mini_pool">Pool</string>
+    <string name="mini_rooms">Rooms</string>
+    <string name="mini_evenings">Evenings</string>
+    <string name="mini_cafe">Café</string>
+
+    <!-- Reservation Page -->
+    <string name="res_titre">Book a Stay</string>
+    <string name="res_sous_titre">Fill in your reservation details</string>
+    <string name="number_of_guests">Number of guests</string>
+    <string name="free_label">Free</string>
+    <string name="child_price_sub">+45 TND / night</string>
+    <string name="stay_options">Stay options</string>
+    <string name="res_choose_dates">Choose your stay dates</string>
+    <string name="res_choose_time">Choose your check-in time</string>
+    <string name="res_check_in_time">Check-in time</string>
+    <string name="res_arrival">Check-in</string>
+    <string name="res_departure">Check-out</string>
+    <string name="res_select_dates">Select dates</string>
+    <string name="res_nights">nights</string>
+    <string name="res_total_price">Total amount:</string>
+    <string name="res_adults">Adults</string>
+    <string name="adults_18_years">18+ yrs (2 included)</string>
+    <string name="res_children">Children</string>
+    <string name="res_nom">Full Name</string>
+    <string name="res_nom_hint">Your full name</string>
+    <string name="res_tel">Phone</string>
+    <string name="res_bouton">Confirm Reservation</string>
+    <string name="res_chambre">Room Type</string>
+    <string name="res_chambre_normale">Standard Room</string>
+    <string name="res_chambre_standard">Standard Garden View Room</string>
+    <string name="res_chambre_vue_mer">Deluxe Sea View Room</string>
+    <string name="res_chambre_suite">Royal Suite</string>
+
+    <string name="dash_title">Dashboard</string>
+    <string name="dash_total_res">Total Reservations</string>
+    <string name="dash_turnover">Total Turnover</string>
+    <string name="dash_total_nights">Booked Nights</string>
+    <string name="dash_commission">Saved Commission</string>
+    <string name="dash_commission_desc">Amount kept by the hotel thanks to direct booking</string>
+    <string name="dash_monthly_chart">Reservations per month</string>
+    <string name="dash_top_rooms">Popular Rooms</string>
+    <string name="dash_total_clients">Registered Clients</string>
+    <string name="dash_refresh">Refresh</string>
+
+    <string name="badge_direct">★ Best price direct booking (-5%)</string>
+    <string name="res_payment_method">Payment Method</string>
+    <string name="pay_hotel">Pay at hotel (upon arrival)</string>
+    <string name="pay_d17">D17 (La Poste)</string>
+    <string name="pay_flouci">Flouci</string>
+    <string name="pay_card">Credit Card</string>
+    <string name="demo_payment_title">Payment Simulation (Demo)</string>
+    <string name="demo_payment_desc">This is a demo simulation screen. No real transaction or banking data is recorded.</string>
+    <string name="demo_confirm">Simulate successful payment</string>
+
+    <string name="contact_hotel">Contact Hotel</string>
+    <string name="reviews_title">Verified Reviews</string>
+
+    <string name="child_under_6">Child (&lt; 6 yrs, Free)</string>
+    <string name="child_6_12">Child (6 - 12 yrs, +45 TND)</string>
+    <string name="opt_wifi">Wi-Fi (Included &amp; Free)</string>
+    <string name="opt_clim">Air conditioning (+20 TND/night if Standard)</string>
+    <string name="opt_petit_dej">Breakfast (+25 TND/pers/night)</string>
+    <string name="opt_demi_pension">Half board (+55 TND/pers/night)</string>
+    <string name="opt_parking">Parking (+10 TND/night)</string>
+    <string name="opt_lit_bebe">Baby cot (Free)</string>
+    <string name="opt_navette">Airport shuttle (+60 TND)</string>
+
+    <string name="price_details_title">Price Details</string>
+    <string name="subtotal">Subtotal</string>
+    <string name="discount_direct">Direct booking discount (-5 %)</string>
+    <string name="total_label">TOTAL</string>
+    <string name="scan_gallery">Scan from gallery</string>
+    <string name="enter_code">Enter code</string>
+    <string name="tab_available">Available</string>
+    <string name="tab_reserved">Reserved</string>
+    <string name="occupancy_rate">Occupancy rate</string>
+    <string name="btn_qr_code">📱 My arrival QR code</string>
+    <string name="btn_avis">⭐ Leave verified review</string>
+
+    <string name="ou_nous_trouver">Where to find us</string>
+    <string name="hotel_adresse_desc">Hammamet, Tunisia</string>
+    <string name="btn_itineraire">Directions</string>
+    <string name="btn_ouvrir_gmaps">Open in Google Maps</string>
+    <string name="distance_titre">How far am I?</string>
+    <string name="distance_calculating">Calculating distance…</string>
+    <string name="distance_result">As-the-crow-flies distance: %s</string>
+    <string name="distance_unknown">GPS position unavailable</string>
+    <string name="distance_fixed_1">From Tunis: ~65 km</string>
+    <string name="distance_fixed_2">From Enfidha Airport: ~40 km</string>
+    <string name="map_fullscreen">Enlarge map</string>
+    <string name="osm_copyright">© OpenStreetMap contributors</string>
+    <string name="btn_qr_itineraire">Directions to hotel</string>
+
+    <!-- Price Detail Labels -->
+    <string name="lbl_extra_adult">Extra Adult</string>
+    <string name="lbl_child_6_12">Child (6-12 yrs)</string>
+    <string name="lbl_clim">Air conditioning</string>
+    <string name="lbl_petit_dej">Breakfast</string>
+    <string name="lbl_demi_pension">Half board</string>
+    <string name="lbl_parking">Parking</string>
+    <string name="lbl_lit_bebe_gratuit">Baby cot: Free</string>
+    <string name="lbl_navette_aeroport">Airport shuttle: Flat rate</string>
+    <string name="lbl_nuits">nights</string>
+    <string name="lbl_pers">pers.</string>
+
+    <!-- Reviews and Pricing -->
+    <string name="reviews_empty">Be the first to leave a review!</string>
+    <string name="rating_new">New</string>
+    <string name="rating_reviews_count">%.1f (%d reviews)</string>
+    <string name="default_rating_reviews">4.9 (128 reviews)</string>
+    <string name="per_night">/ night</string>
+    <string name="home_desc_complet">Enjoy an unforgettable stay with top-of-the-range service, a relaxing spa, water activities and refined cuisine.</string>
+    <string name="admin_clients_nom">Name</string>
+    <string name="admin_clients_telephone">Phone</string>
+    <string name="admin_clients_action">Action</string>
+    <string name="admin_clients_aucun">No registered clients</string>
+
+    <!-- Why choose JaziraStay -->
+    <string name="why_choose_jazira">Why choose JaziraStay?</string>
+    <string name="feature_free_cancel">Free Cancellation</string>
+    <string name="feature_secure_payment">Secure Payment</string>
+    <string name="feature_sea_view">Sea View</string>
+
+    <!-- Loyalty & Reservations -->
+    <string name="loyalty_title">Loyalty Program 🌟</string>
+    <string name="loyalty_points">Accumulated points: %d pts</string>
+    <string name="loyalty_points_default">Accumulated points: 0 pts</string>
+    <string name="loyalty_palier_reached">🎁 Level reached (50 pts): -10% on your next stay!</string>
+    <string name="loyalty_palier_need">%d more pts for -10%% level</string>
+    <string name="loyalty_palier_default">50 more pts for -10% level</string>
+    <string name="res_empty_title">No reservation found</string>
+    <string name="res_empty_desc">Make your first reservation!</string>
+    <string name="res_error_title">Error loading reservations</string>
+
+    <!-- Client Details & Form -->
+    <string name="lbl_client_email">Email:</string>
+    <string name="lbl_client_tel">Phone:</string>
+    <string name="lbl_client_registered">Registered on:</string>
+    <string name="lbl_client_reservations">Reservations:</string>
+    <string name="admin_client_info_sub">Client Information</string>
+    <string name="btn_voir">View</string>
+
+    <!-- Validation & Toast Messages -->
+    <string name="log_err_fields">Please fill in all fields</string>
+    <string name="toast_admin_login_success">Administrator login successful!</string>
+    <string name="toast_login_success">Login successful!</string>
+    <string name="toast_instructions_sent">Instructions sent to %s</string>
+    <string name="toast_valid_email_req">Please enter a valid email address</string>
+    <string name="toast_signup_error">Error during registration</string>
+    <string name="toast_checkin_hours">Check-in is available between 12:00 and 23:00</string>
+    <string name="toast_max_capacity">Maximum capacity for this room: %d persons</string>
+    <string name="toast_select_dates">Please select your stay dates</string>
+    <string name="toast_code_not_found">Reservation code not found</string>
+    <string name="toast_res_cancelled">Reservation cancelled successfully</string>
+    <string name="toast_fill_fields">Please fill in name, first name and email.</string>
+    <string name="toast_client_updated">Client updated successfully!</string>
+    <string name="toast_client_created">Client registered successfully!</string>
+    <string name="toast_client_deleted">Client deleted successfully</string>
+</resources>
